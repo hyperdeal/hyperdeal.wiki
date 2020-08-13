@@ -12,7 +12,7 @@ cmake \
     -D DEAL_II_WITH_64BIT_INDICES="ON" \
     -D CMAKE_BUILD_TYPE="DebugRelease" \
     -D CMAKE_CXX_COMPILER="mpic++" \
-    -D CMAKE_CXX_FLAGS="-march=native -Wno-array-bounds" \
+    -D CMAKE_CXX_FLAGS="-march=native -Wno-array-bounds -std=c++17" \
     -D DEAL_II_CXX_FLAGS_RELEASE="-O3" \
     -D CMAKE_C_COMPILER="mpicc" \
     -D CMAKE_INSTALL_PREFIX="../dealii-install" \
@@ -25,6 +25,7 @@ cmake \
     -D DEAL_II_WITH_TRILINOS="OFF" \
     -D DEAL_II_WITH_THREADS="OFF" \
     -D DEAL_II_WITH_METIS:BOOL="OFF" \
+    -D DEAL_II_COMPONENT_EXAMPLES="OFF" \
     ../dealii
 
 make -j20

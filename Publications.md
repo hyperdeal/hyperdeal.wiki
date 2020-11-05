@@ -15,13 +15,17 @@ If you use `hyper.deal`, please cite the release paper:
 Publications using `hyper.deal`:
 
 ```
-@article{arndt2019,
-  title   = {ExaDG---High-Oder Discontinuous Galerkin for the ExaScale},
-  author  = {Arndt, Daniel and Fehn, Niklas and Kanschat, Guido and Kormann, 
-             Katharina and Kronbichler, Martin and Munch, Peter and Wall, 
-             Wolfgang A. and Witte, Julius},
-  journal = {},
-  year    = {2019}
+@inproceedings{arndt2020,
+author    = {D. Arndt and N. Fehn and G. Kanschat and K. Kormann and M. Kronbichler and P. Munch and W. A. Wall and J. Witte},
+title     = {{ExaDG} -- High-Order Discontinuous {G}alerkin for the Exa-Scale},
+booktitle = "Software for Exascale Computing -- SPPEXA 2016--2019",
+series    = {Lecture Notes in Computational Science and Engineering 136},
+year      = "2020",
+publisher = "Springer International Publishing",
+address   = "Cham",
+pages     = "189--224",
+editor    = "Bungartz, H.-J. and Reiz, S. and Uekermann, B. and Neumann, P. and Nagel, W. E.",
+doi       = {10.1007/978-3-030-47956-5_8}
 }
 ```
 
@@ -35,7 +39,7 @@ Further readings related to `deal.II` and matrix-free methods:
   journal   = {ACM Transactions on Mathematical Software (TOMS)},
   volume    = {45},
   number    = {3},
-  pages     = {1--40},
+  pages     = {29:1--40},
   year      = {2019},
   publisher = {ACM New York, NY, USA},
   doi       = {10.1145/3325864}
@@ -49,7 +53,8 @@ Further readings related to `deal.II` and matrix-free methods:
   volume    = {63},
   pages     = {135--147},
   year      = {2012},
-  publisher = {Elsevier}
+  publisher = {Elsevier},
+  doi       = {10.1016/j.compfluid.2012.04.012}
 }
 
 @article{Arndt2020,
@@ -59,7 +64,8 @@ Further readings related to `deal.II` and matrix-free methods:
                and Wells, David},
   title     = {The deal.II finite element library: Design, features, and insights},
   journal   = {Computers and Mathematics with Applications},
-  volume    = {submitted},
-  year      = 2020
+  volume    = {in press},
+  year      = 2020,
+  doi       = {10.1016/j.camwa.2020.02.022}
 }
 ```

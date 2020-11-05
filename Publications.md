@@ -6,7 +6,7 @@ If you use `hyper.deal`, please cite the release paper:
                    high-dimensional partial differential equations},  
   author        = {Munch, Peter and Kormann, Katharina and Kronbichler, Martin},
   year          = {2020},
-  eprint        = {2020.08110},
+  eprint        = {2002.08110},
   archivePrefix = {arXiv},
   primaryClass  = {cs.MS}
 }

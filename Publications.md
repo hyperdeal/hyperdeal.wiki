@@ -16,7 +16,8 @@ Publications using `hyper.deal`:
 
 ```
 @inproceedings{arndt2020,
-author    = {D. Arndt and N. Fehn and G. Kanschat and K. Kormann and M. Kronbichler and P. Munch and W. A. Wall and J. Witte},
+author    = {D. Arndt and N. Fehn and G. Kanschat and K. Kormann and M. Kronbichler and 
+             P. Munch and W. A. Wall and J. Witte},
 title     = {{ExaDG} -- High-Order Discontinuous {G}alerkin for the Exa-Scale},
 booktitle = "Software for Exascale Computing -- SPPEXA 2016--2019",
 series    = {Lecture Notes in Computational Science and Engineering 136},
@@ -28,6 +29,10 @@ editor    = "Bungartz, H.-J. and Reiz, S. and Uekermann, B. and Neumann, P. and 
 doi       = {10.1007/978-3-030-47956-5_8}
 }
 ```
+
+Presentations on/using `hyper.deal`:
+
+- P. Munch, K. Kormann, M. Kronbichler, Solving the high-dimensional Vlasov equation with deal.II and hyper.deal, 8th deal.II Users and Developers Workshop, virtual one-day meeting, May 26, 2020. [PDF](https://dealii.org/workshop-2020/slides-munch-dealii-2020.pdf) [VIDEO](https://youtu.be/G1uLEAm8jSc)
 
 Further readings related to `deal.II` and matrix-free methods:
 

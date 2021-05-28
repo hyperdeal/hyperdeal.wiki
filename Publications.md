@@ -16,17 +16,17 @@ Publications using `hyper.deal`:
 
 ```
 @inproceedings{arndt2020,
-author    = {D. Arndt and N. Fehn and G. Kanschat and K. Kormann and M. Kronbichler and 
-             P. Munch and W. A. Wall and J. Witte},
-title     = {{ExaDG} -- High-Order Discontinuous {G}alerkin for the Exa-Scale},
-booktitle = "Software for Exascale Computing -- SPPEXA 2016--2019",
-series    = {Lecture Notes in Computational Science and Engineering 136},
-year      = "2020",
-publisher = "Springer International Publishing",
-address   = "Cham",
-pages     = "189--224",
-editor    = "Bungartz, H.-J. and Reiz, S. and Uekermann, B. and Neumann, P. and Nagel, W. E.",
-doi       = {10.1007/978-3-030-47956-5_8}
+  author    = {D. Arndt and N. Fehn and G. Kanschat and K. Kormann and M. Kronbichler and 
+               P. Munch and W. A. Wall and J. Witte},
+  title     = {{ExaDG} -- High-Order Discontinuous {G}alerkin for the Exa-Scale},
+  booktitle = "Software for Exascale Computing -- SPPEXA 2016--2019",
+  series    = {Lecture Notes in Computational Science and Engineering 136},
+  year      = "2020",
+  publisher = "Springer International Publishing",
+  address   = "Cham",
+  pages     = "189--224",
+  editor    = "Bungartz, H.-J. and Reiz, S. and Uekermann, B. and Neumann, P. and Nagel, W. E.",
+  doi       = {10.1007/978-3-030-47956-5_8}
 }
 ```
 
@@ -49,7 +49,8 @@ Further readings related to `deal.II` and matrix-free methods:
   publisher = {ACM New York, NY, USA},
   doi       = {10.1145/3325864}
 }
-
+```
+```
 @article{kronbichler2012generic,
   title     = {A generic interface for parallel cell-based finite element 
                operator application},
@@ -61,7 +62,8 @@ Further readings related to `deal.II` and matrix-free methods:
   publisher = {Elsevier},
   doi       = {10.1016/j.compfluid.2012.04.012}
 }
-
+```
+```
 @Article{dealii2019design,
   title   = {The {deal.II} finite element library: Design, features, and insights},
   author  = {Daniel Arndt and Wolfgang Bangerth and Denis Davydov and
@@ -76,7 +78,8 @@ Further readings related to `deal.II` and matrix-free methods:
   issn    = {0898-1221},
   url     = {https://arxiv.org/abs/1910.13247}
 }
-
+```
+```
 @article{dealII92,
   title     = {The \texttt{deal.II} Library, Version 9.2},
   author    = {Daniel Arndt and Wolfgang Bangerth and Bruno Blais and

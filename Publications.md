@@ -62,15 +62,35 @@ Further readings related to `deal.II` and matrix-free methods:
   doi       = {10.1016/j.compfluid.2012.04.012}
 }
 
-@article{Arndt2020,
-  author    = {Arndt, Daniel and Bangerth, Wolfgang and Davydov, Denis and 
-               Heister, Timo and Heltai, Luca and Kronbichler, Martin and 
-               Maier, Matthias and Pelteret, Jean-Paul and Turcksin, Bruno 
-               and Wells, David},
-  title     = {The deal.II finite element library: Design, features, and insights},
-  journal   = {Computers and Mathematics with Applications},
-  volume    = {in press},
-  year      = 2020,
-  doi       = {10.1016/j.camwa.2020.02.022}
+@Article{dealii2019design,
+  title   = {The {deal.II} finite element library: Design, features, and insights},
+  author  = {Daniel Arndt and Wolfgang Bangerth and Denis Davydov and
+             Timo Heister and Luca Heltai and Martin Kronbichler and
+             Matthias Maier and Jean-Paul Pelteret and Bruno Turcksin and
+             David Wells},
+  journal = {Computers \& Mathematics with Applications},
+  year    = {2021},
+  DOI     = {10.1016/j.camwa.2020.02.022}
+  pages   = {407-422},
+  volume  = {81},
+  issn    = {0898-1221},
+  url     = {https://arxiv.org/abs/1910.13247}
+}
+
+@article{dealII92,
+  title     = {The \texttt{deal.II} Library, Version 9.2},
+  author    = {Daniel Arndt and Wolfgang Bangerth and Bruno Blais and
+               Thomas C. Clevenger and Marc Fehling and Alexander V. Grayver and
+               Timo Heister and Luca Heltai and Martin Kronbichler and Matthias Maier and
+               Peter Munch and Jean-Paul Pelteret and Reza Rastak and
+               Ignacio Thomas and Bruno Turcksin and Zhuoran Wang and David Wells},
+  journal   = {Journal of Numerical Mathematics},
+  publisher = {De Gruyter},
+  year      = {2020},
+  volume    = {28},
+  number    = {3},
+  pages     = {131-146},
+  DOI       = {10.1515/jnma-2020-0043},
+  url       = {https://dealii.org/deal92-preprint.pdf}
 }
 ```
